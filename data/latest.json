@@ -7,7 +7,7 @@
     "price": null,
     "list_price": null,
     "in_stock": true,
-    "timestamp": "2026-12-14T12:01:55.021361Z"
+    "timestamp": "2026-12-15T12:01:47.571120Z"
   },
   {
     "sku": "0000001",
@@ -17,7 +17,7 @@
     "price": null,
     "list_price": null,
     "in_stock": true,
-    "timestamp": "2026-12-14T12:02:08.936742Z"
+    "timestamp": "2026-12-15T12:02:02.724039Z"
   },
   {
     "sku": "0000001",
@@ -27,7 +27,7 @@
     "price": null,
     "list_price": null,
     "in_stock": true,
-    "timestamp": "2026-12-14T12:02:22.877632Z"
+    "timestamp": "2026-12-15T12:02:16.751251Z"
   },
   {
     "sku": "0000001",
@@ -37,7 +37,7 @@
     "price": null,
     "list_price": null,
     "in_stock": true,
-    "timestamp": "2026-12-14T12:02:36.785684Z"
+    "timestamp": "2026-12-15T12:02:31.001514Z"
   },
   {
     "sku": "0000001",
@@ -47,7 +47,7 @@
     "price": null,
     "list_price": null,
     "in_stock": true,
-    "timestamp": "2026-12-14T12:02:50.707010Z"
+    "timestamp": "2026-12-15T12:02:45.228347Z"
   },
   {
     "sku": "0000001",
@@ -57,7 +57,7 @@
     "price": null,
     "list_price": null,
     "in_stock": true,
-    "timestamp": "2026-12-14T12:03:04.620544Z"
+    "timestamp": "2026-12-15T12:02:59.906063Z"
   },
   {
     "sku": "0000002",
@@ -67,7 +67,7 @@
     "price": null,
     "list_price": null,
     "in_stock": true,
-    "timestamp": "2026-12-14T12:03:18.536316Z"
+    "timestamp": "2026-12-15T12:03:15.530438Z"
   },
   {
     "sku": "0000002",
@@ -77,7 +77,7 @@
     "price": null,
     "list_price": null,
     "in_stock": true,
-    "timestamp": "2026-12-14T12:03:32.434585Z"
+    "timestamp": "2026-12-15T12:03:31.332595Z"
   },
   {
     "sku": "0000002",
@@ -87,7 +87,7 @@
     "price": null,
     "list_price": null,
     "in_stock": true,
-    "timestamp": "2026-12-14T12:03:46.429796Z"
+    "timestamp": "2026-12-15T12:03:46.468885Z"
   },
   {
     "sku": "0000002",
@@ -97,7 +97,7 @@
     "price": null,
     "list_price": null,
     "in_stock": true,
-    "timestamp": "2026-12-14T12:04:00.431751Z"
+    "timestamp": "2026-12-15T12:04:02.114378Z"
   },
   {
     "sku": "0000002",
@@ -107,7 +107,7 @@
     "price": null,
     "list_price": null,
     "in_stock": true,
-    "timestamp": "2026-12-14T12:04:14.371086Z"
+    "timestamp": "2026-12-15T12:04:17.224041Z"
   },
   {
     "sku": "0000002",
@@ -117,6 +117,6 @@
     "price": null,
     "list_price": null,
     "in_stock": true,
-    "timestamp": "2026-12-14T12:04:28.317131Z"
+    "timestamp": "2026-12-15T12:04:32.962710Z"
   }
 ]
